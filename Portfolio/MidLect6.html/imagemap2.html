@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Image Map with 2 Links</title>
+<link rel="stylesheet" href="imagemap2.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Image Map with 2 Links</h1>
+    <p>Click the phone area and the coffee area on the image below.</p>
+
+    <img src="Notebook with cup of coffee and cellphone.jpg" usemap="#image-map" alt="Notebook with cup of coffee and cellphone - clickable areas">
+
+    <map name="image-map">
+        <area target="_blank" alt="Phone" title="Phone" href="https://en.wikipedia.org/wiki/Mobile_phone" coords="255,674,72,323" shape="rect">
+        <area target="_blank" alt="Coffee" title="Coffee" href="https://en.wikipedia.org/wiki/Coffee" coords="360,89,141" shape="circle">
+    </map>
+
+    <p class="note">
+        This image map has exactly two clickable links:<br>
+        • Rectangle over the phone → Wikipedia Mobile Phone<br>
+        • Circle over the coffee → Wikipedia Coffee
+    </p>
+
+    <p style="margin-top: 30px;">
+        Back to main page: <a href="MidLect6.html">MidLect6.html</a>
+    </p>
+</div>
+
+</body>
+</html>

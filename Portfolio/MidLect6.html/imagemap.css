@@ -1,0 +1,23 @@
+body{
+        font-family: Arial, sans-serif;
+        margin: 25px;
+        background: #f4f4f4;
+        color:#222;
+    }
+
+    .box{
+        background: white;
+        padding: 18px;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+        max-width: 1200px;
+        margin:auto;
+    }
+
+    img{
+        width: 100%;
+        max-width: 1152px;
+        border:2px solid #000;
+        display:block;
+        margin:auto;
+    }

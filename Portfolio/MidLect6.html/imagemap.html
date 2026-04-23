@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Image Map Activity</title>
+<link rel="stylesheet" href="imagemap.css">
+</head>
+
+<body>
+
+<div class="box">
+    <h1>Image Map (Circle, Triangle, Square)</h1>
+    <p>Click the shapes to open their pages.</p>
+
+    <img src="shapes.jpg" alt="Shapes Image Map" usemap="#shapemap">
+
+    <map name="shapemap">
+
+        <area shape="circle"
+              coords="227,301,129"
+              href="circle.html"
+              alt="Blue Circle">
+
+        <area shape="poly"
+              coords="577,165,444,430,712,430"
+              href="triangle.html"
+              alt="Yellow Triangle">
+
+        <area shape="rect"
+              coords="843,163,1108,428"
+              href="square.html"
+              alt="Green Square">
+
+    </map>
+
+    <p style="margin-top:15px;">
+        Back to: <a href="MidLect6.html">MidLect6.html</a>
+    </p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinAct2 - Exact Recreation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="paper">
+    <div class="header-container">
+        <div class="logo-circle">LOGO</div>
+        <div class="title-block">
+            <h1 class="serif uppercase">Sample University</h1>
+            <p class="uppercase">Enrollment System</p>
+            <h2 class="serif uppercase">Personal Data Sheet</h2>
+            <div class="subtitle italic">(Graduate School, Law, Medicine)</div>
+        </div>
+        <div class="top-right">
+            <div class="field-row">
+                <span class="label-fixed">Program:</span>
+                <input type="text" class="line-input">
+            </div>
+            <div class="field-row" style="margin-top: 15px;">
+                <span class="label-fixed">Student #:</span>
+                <input type="text" class="line-input">
+            </div>
+        </div>
+    </div>
+
+    <div class="names-row">
+        <div class="name-col">
+            <input type="text" class="line-input">
+            <div class="sub-label uppercase">Surname</div>
+        </div>
+        <div class="name-col">
+            <input type="text" class="line-input">
+            <div class="sub-label uppercase">Given Name</div>
+        </div>
+        <div class="name-col">
+            <input type="text" class="line-input">
+            <div class="sub-label uppercase">Middle Name</div>
+        </div>
+        <div class="name-col" style="flex: 0.6;">
+            <input type="text" class="line-input">
+            <div class="sub-label">AUXILIARY NAME<br>(Sr, Jr, I, II, III, etc.)</div>
+        </div>
+    </div>
+
+    <div class="section-title uppercase">Student Details:</div>
+
+    <div class="field-row">
+        <span class="label-fixed">City Address:</span>
+        <input type="text" class="line-input">
+    </div>
+
+    <div style="display: flex; gap: 20px;">
+        <div class="field-row" style="flex: 1;">
+            <span class="label-fixed">Zip Code :</span>
+            <input type="text" class="line-input">
+        </div>
+        <div class="field-row" style="flex: 1.5;">
+            <span class="label-fixed">Tel. No. :</span>
+            <input type="text" class="line-input">
+        </div>
+        <div class="field-row" style="flex: 2;">
+            <span class="label-fixed">E-mail address :</span>
+            <input type="text" class="line-input">
+        </div>
+    </div>
+
+    <div class="field-row">
+        <span class="label-fixed">Home Address :</span>
+        <input type="text" class="line-input">
+    </div>
+
+    <div class="grid-2">
+        <div>
+            <div class="field-row"><span class="label-fixed" style="width:80px;">Zip Code</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:80px;">Birthday</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:80px;">Birthplace</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:80px;">Citizenship</span>: <input type="text" class="line-input"></div>
+        </div>
+        <div>
+            <div class="field-row"><span class="label-fixed" style="width:80px;">Region</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:80px;">Age</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:80px;">Religion</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:80px;">Sex</span>: <input type="text" class="line-input"></div>
+        </div>
+    </div>
+
+    <div class="field-row" style="margin-top: 5px;">
+        <span class="label-fixed">If Alien, ACR # <i>(see Registrar)</i>:</span>
+        <input type="text" class="line-input" style="width: 150px;">
+    </div>
+
+    <div class="status-container">
+        <div>
+            <span class="bold">Legal Status:</span>
+            <div style="margin-top: 5px;">
+                <div class="checkbox-item"><input type="checkbox"> Citizen of RP</div>
+                <div class="checkbox-item"><input type="checkbox"> Permanent Resident</div>
+                <div class="checkbox-item"><input type="checkbox"> Person granted permission to enter and remain as a student in RP on a visa for a defined period of time</div>
+                <div class="checkbox-item"><input type="checkbox"> Person granted permission to enter and remain as a child or spouse of a worker on a visa for a defined period of time</div>
+                <div class="checkbox-item"><input type="checkbox"> Other visa</div>
+                <div class="checkbox-item"><input type="checkbox"> Legal status not known</div>
+            </div>
+        </div>
+        <div>
+            <span class="bold">Civil Status:</span>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; margin-top: 5px;">
+                <div>
+                    <div class="checkbox-item"><input type="checkbox"> Single</div>
+                    <div class="checkbox-item"><input type="checkbox"> Married</div>
+                    <div class="checkbox-item"><input type="checkbox"> Divorced</div>
+                </div>
+                <div>
+                    <div class="checkbox-item"><input type="checkbox"> Widowed</div>
+                    <div class="checkbox-item"><input type="checkbox"> Separated</div>
+                </div>
+            </div>
+            <div style="margin-top: 15px;">
+                <div style="display: flex; gap: 15px;">
+                    <div class="checkbox-item"><input type="checkbox"> Working</div>
+                    <div class="checkbox-item"><input type="checkbox"> Not working</div>
+                </div>
+                <div class="field-row" style="font-size: 11px;">
+                    <span class="label-fixed">If working: Office/Bus. Tel. # :</span>
+                    <input type="text" class="line-input">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="family-grid">
+        <div>
+            <div class="col-title uppercase">Father's Information:</div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Surname</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">First Name</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Middle Name</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Auxiliary Name</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Occupation/<br>Employment</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Educational<br>Attainment</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Parent's Address:</span><input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Zip Code</span>: <input type="text" class="line-input"></div>
+        </div>
+        <div>
+            <div class="col-title uppercase">Mother's Information:</div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Surname</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">First Name</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Middle Name</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Auxiliary Name</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Occupation/<br>Employment</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Educational<br>Attainment</span>: <input type="text" class="line-input"></div>
+            <div style="height: 20px;"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Parent's Tel. #</span>: <input type="text" class="line-input"></div>
+        </div>
+    </div>
+
+    <div class="col-title uppercase" style="margin-top: 20px;">Guardian's Information: <span style="font-weight: normal; text-transform: none; margin-left: 30px;">(If Applicable)</span></div>
+    <div class="family-grid" style="gap: 20px;">
+        <div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Surname</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">First Name</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Middle Name</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Auxiliary Name</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Occupation/<br>Employment</span>: <input type="text" class="line-input"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Off./Bus. Tel. #</span>: <input type="text" class="line-input"></div>
+        </div>
+        <div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Guardian's<br>Address</span>: <input type="text" class="line-input"></div>
+            <div style="height: 20px;"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Zip Code</span>: <input type="text" class="line-input"></div>
+            <div style="height: 20px;"></div>
+            <div class="field-row"><span class="label-fixed" style="width:100px;">Tel. #</span>: <input type="text" class="line-input"></div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
